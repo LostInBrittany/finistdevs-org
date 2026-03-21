@@ -30,8 +30,22 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Detect path prefix
+        id: prefix
+        run: |
+          PAGES_URL=$(gh api repos/${{ github.repository }}/pages --jq '.custom_domain // empty' 2>/dev/null || true)
+          if [ -z "$PAGES_URL" ]; then
+            echo "prefix=/${{ github.event.repository.name }}/" >> $GITHUB_OUTPUT
+          else
+            echo "prefix=/" >> $GITHUB_OUTPUT
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Build Eleventy site
         run: npx eleventy
+        env:
+          PATH_PREFIX: ${{ steps.prefix.outputs.prefix }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4

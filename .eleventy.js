@@ -76,19 +76,35 @@ export default function (eleventyConfig) {
     }
   })
 
-  // If you want to use an alternative file structure,
-  // then you can uncomment this return statement
-  // and change the values for one or more of these directories
-  // (defaults shown).
-  /*
-  return {
-    dir: {
-      input: '.',
-      includes: '_includes',
-      data: '_data',
-      output: '_site'
-    },
-    pathPrefix: '/',
+  // Set pathPrefix from environment variable (for GitHub Pages subdirectory deployment)
+  var pathPrefix = process.env.PATH_PREFIX || '/'
+
+  // Add a universal filter to prefix URLs
+  eleventyConfig.addFilter('url', function (url) {
+    if (!url) return url
+    if (pathPrefix === '/') return url
+    if (url.startsWith('/') && !url.startsWith(pathPrefix)) {
+      return pathPrefix.replace(/\/$/, '') + url
+    }
+    return url
+  })
+
+  // Make pathPrefix available as global data
+  eleventyConfig.addGlobalData('pathPrefix', pathPrefix)
+
+  // Transform all absolute paths in HTML output when pathPrefix is set
+  if (pathPrefix !== '/') {
+    eleventyConfig.addTransform('pathPrefix', (content, outputPath) => {
+      if (outputPath && outputPath.endsWith('.html')) {
+        return content
+          .replace(/(href|src|content)="\/(?!\/)/g, `$1="${pathPrefix.replace(/\/$/, '')}/`)
+          .replace(/(url\(['"]?)\/(?!\/)/g, `$1${pathPrefix.replace(/\/$/, '')}/`)
+      }
+      return content
+    })
   }
-  */
+
+  return {
+    pathPrefix: pathPrefix,
+  }
 }
