@@ -1,0 +1,30 @@
+{
+  "name": "finistdevs-org",
+  "version": "0.1",
+  "description": "FinistDevs - La communauté dev du Finistère",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "ELEVENTY_ENV=production node node_modules/.bin/eleventy",
+    "dev": "ELEVENTY_ENV=development node  node_modules/.bin/eleventy --serve",
+    "debug": "DEBUG=* node -r esm node_modules/.bin/eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/lostinbrittany/drowstar-com.git",
+    "https": "https://gitlab.com/lostinbrittany/drowstar-com.git",
+    "editUrl": "https://gitlab.com/lostinbrittany/drowstar-com/-/edit/master"
+  },
+  "author": "Horacio Gonzalez",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://gitlab.com/lostinbrittany/drowstar-com/issues"
+  },
+  "homepage": "https://gitlab.com/lostinbrittany/drowstar-com#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "clean-css": "^5.3.3",
+    "html-minifier": "^4.0.0",
+    "terser": "^5.39.0"
+  }
+}
