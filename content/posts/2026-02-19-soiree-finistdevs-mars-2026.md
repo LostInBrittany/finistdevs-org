@@ -8,10 +8,10 @@ locale: "fr"
 layout: "layouts/post"
 templateEngineOverride: "11ty.js,md"
 description: "Chers membres de la communauté FinistDevs, Nous sommes heureux de vous inviter à notre soirée de mars 2026, qui se tiendra le jeudi 5 mars 2026, dès 18h30, d..."
-thumbnail: "/img/meetup/soiree-mars-2026.jpeg"
+thumbnail: "/img/meetup/2026/02/19/cover.jpg"
 ---
 
-<p><img src="/img/meetup/soiree-mars-2026.jpeg" alt="Soirée FinistDevs Mars 2026"></p>
+<p><img src="/img/meetup/2026/02/19/cover.jpg" alt="Soirée FinistDevs Mars 2026"></p>
 
 <!-- wp:paragraph -->
 <p><strong>Chers membres de la communauté FinistDevs,</strong></p>

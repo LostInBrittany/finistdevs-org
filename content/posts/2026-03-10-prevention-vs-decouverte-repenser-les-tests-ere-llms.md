@@ -8,10 +8,10 @@ locale: "fr"
 layout: "layouts/post"
 templateEngineOverride: "11ty.js,md"
 description: "Chers membres de la communauté FinistDevs, En partenariat avec le Finist'AI Club, nous sommes heureux de vous inviter à une soirée spéciale le mardi 24 mars ..."
-thumbnail: "/img/meetup/tests-llms-mars-2026.jpeg"
+thumbnail: "/img/meetup/2026/03/10/cover.jpg"
 ---
 
-<p><img src="/img/meetup/tests-llms-mars-2026.jpeg" alt="Prévention vs. découverte : repenser les tests à l&#39;ère des LLMs"></p>
+<p><img src="/img/meetup/2026/03/10/cover.jpg" alt="Prévention vs. découverte : repenser les tests à l&#39;ère des LLMs"></p>
 
 <!-- wp:paragraph -->
 <p><strong>Chers membres de la communauté FinistDevs,</strong></p>

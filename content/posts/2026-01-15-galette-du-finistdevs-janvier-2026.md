@@ -8,10 +8,10 @@ locale: "fr"
 layout: "layouts/post"
 templateEngineOverride: "11ty.js,md"
 description: "Chers membres de la communauté FinistDevs, Nous sommes heureux de vous inviter à la traditionnelle Galette du FinistDevs, qui se tiendra le jeudi 29 janvier ..."
-thumbnail: "/img/meetup/galette-janvier-2026.jpeg"
+thumbnail: "/img/meetup/2026/01/15/cover.jpg"
 ---
 
-<p><img src="/img/meetup/galette-janvier-2026.jpeg" alt="Galette du FinistDevs — janvier 2026"></p>
+<p><img src="/img/meetup/2026/01/15/cover.jpg" alt="Galette du FinistDevs — janvier 2026"></p>
 
 <!-- wp:paragraph -->
 <p><strong>Chers membres de la communauté FinistDevs,</strong></p>
