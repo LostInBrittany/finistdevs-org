@@ -2,16 +2,16 @@
 title: "Soirée FinistDevs Avril 2026"
 date: "2026-03-31"
 permalink: "/2026/03/31/soiree-finistdevs-avril-2026/"
-tags: ["posts", "Evénement", "Ifremer", "HPC", "Galaxy", "FAIR", "données", "Claude Code", "IA", "Zenika"]
+tags: ["posts", "Evénement", "Ifremer", "HPC", "Galaxy", "FAIR", "données", "recherche", "Zenika"]
 author: "admin"
 locale: "fr"
 layout: "layouts/post"
 templateEngineOverride: "11ty.js,md"
 description: "Chers membres de la communauté FinistDevs, Nous sommes heureux de vous inviter à notre soirée d'avril 2026, qui se tiendra le mardi 14 avril 2026, dès 18h30,..."
-thumbnail: "/img/meetup/finistdevs-default.jpeg"
+thumbnail: "/img/meetup/2026/03/31/cover.jpg"
 ---
 
-<p><img src="/img/meetup/finistdevs-default.jpeg" alt="Soirée FinistDevs Avril 2026"></p>
+<p><img src="/img/meetup/2026/03/31/cover.jpg" alt="Soirée FinistDevs Avril 2026"></p>
 
 <!-- wp:paragraph -->
 <p><strong>Chers membres de la communauté FinistDevs,</strong></p>
@@ -22,7 +22,7 @@ thumbnail: "/img/meetup/finistdevs-default.jpeg"
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Deux sujets très différents ce mois-ci, avec un même fil conducteur : des outils et des pratiques pour faire avancer des projets concrets, de la recherche scientifique au développement assisté par IA.</p>
+<p>Au programme ce mois-ci, un sujet à la croisée du data engineering, du calcul haute performance et de la recherche scientifique.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":4} -->
@@ -41,20 +41,8 @@ thumbnail: "/img/meetup/finistdevs-default.jpeg"
 <p>Ils présenteront également la mise en place d'environnements de recherche portables et reproductibles, la création de <strong>VRE</strong> thématiques, ainsi que la formalisation de workflows reproductibles avec <strong>Galaxy</strong>, en intégrant les principes <strong>FAIR</strong>. Un talk à l'interface entre data engineering, HPC et recherche scientifique dans le domaine marin.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":4} -->
-<h4>Claude Code : de zéro à héro</h4>
-<!-- /wp:heading -->
-
 <!-- wp:paragraph -->
-<p><strong>Stéphane Leroy</strong></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Un terminal, un agent IA, 45 minutes : tout se construit en live, du premier prompt au produit fini. Pas de démo préparée à l'avance, pas de filet. L'idée est de découvrir ensemble ce qui sépare un développeur qui utilise l'IA d'un développeur qui l'orchestre réellement. Et cette fois, le public ne restera pas simple spectateur.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p>Comme d'habitude : des talks, puis des échanges et des discussions informelles autour d'un verre.</p>
+<p>Comme d'habitude : le talk, puis des échanges et des discussions informelles autour d'un verre.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
