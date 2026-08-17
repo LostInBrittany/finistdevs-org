@@ -60,7 +60,10 @@ export default {
     // Options for your archive of posts,
     // used in _includes/layout/archive.11ty.js
     postsArchive: {
-      // Heading for your most recent posts, used on home page
+      // Heading for your most recent posts, used on the home page only
+      homeHeadline: 'Nos derniers rendez-vous',
+      // Heading for the paginated listing pages, which reach back to the
+      // mixed early archive (event write-ups, photos, community news)
       headline: 'Derniers articles',
       // Invite the user to visit your archive of posts, used on home page
       prompt: '… consultez les archives du blog 👀',

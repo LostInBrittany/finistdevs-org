@@ -29,6 +29,10 @@ export function render(data) {
        <p>Depuis 2011, nous organisons des meetups, des conférences et des événements autour du développement logiciel. Rejoignez-nous pour échanger sur Java, le Cloud, DevOps, le Web et bien d'autres technologies.</p>`
     : ''
 
+  var headline = pageNum === 0
+    ? l10n.postsArchive.homeHeadline
+    : l10n.postsArchive.headline
+
   var paginationInfo = `<div class="pagination-info">Page ${pageNum + 1} / ${totalPages}</div>`
 
   var paginationNav = totalPages > 1
@@ -45,7 +49,7 @@ export function render(data) {
 
   return `<article>
     ${intro}
-    <h2>${l10n.postsArchive.headline}</h2>
+    <h2>${headline}</h2>
     ${paginationNav}
     ${this.archive(data, data.pagination.items)}
     ${paginationNav}
